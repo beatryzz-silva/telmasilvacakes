@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Fazer Pedido</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="pedido-container">
+
+        <div class="pedido-box">
+
+            <img src="imagens/logo.png"
+                class="logo-pedido">
+
+            <h1>Fazer Pedido</h1>
+
+            <input
+                type="text"
+                id="nome"
+                placeholder="Nome Completo">
+
+            <input
+                type="text"
+                id="telefone"
+                placeholder="Telefone">
+
+            <input
+                type="email"
+                id="email"
+                placeholder="E-mail">
+
+            <input
+                type="date"
+                id="data">
+
+            <textarea
+                id="observacao"
+                placeholder="Observações"></textarea>
+
+            <button onclick="enviarPedido()">
+                Confirmar Pedido
+            </button>
+
+            <button onclick="voltar()">
+                Voltar
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="pedido.js"></script>
+
+</body>
+
+</html>

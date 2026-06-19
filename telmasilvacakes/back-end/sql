@@ -1,0 +1,130 @@
+## 🗄️ Banco de Dados
+
+O sistema utiliza PostgreSQL para armazenar os produtos da confeitaria.
+
+### Criação da tabela
+
+```sql
+CREATE TABLE produtos (
+    id SERIAL PRIMARY KEY,
+    nome VARCHAR(100),
+    descricao VARCHAR(255),
+    preco NUMERIC(10,2),
+    categoria VARCHAR(20),
+    foto VARCHAR(255)
+);
+```
+
+### Inserção dos Bolos
+
+```sql
+INSERT INTO produtos
+(nome, descricao, preco, categoria, foto)
+
+VALUES
+
+('Bolo Ninho com Morango',
+'Recheio de leite ninho e morango',
+120.00,
+'bolo',
+'imagens/bolo1.png'),
+
+('Bolo Brigadeiro Gourmet',
+'Chocolate e brigadeiro artesanal',
+110.00,
+'bolo',
+'imagens/bolo2.png'),
+
+('Bolo Dois Amores',
+'Chocolate branco e preto',
+115.00,
+'bolo',
+'imagens/bolo3.png'),
+
+('Bolo Prestígio',
+'Chocolate com coco',
+105.00,
+'bolo',
+'imagens/bolo4.png'),
+
+('Bolo Ferrero Rocher',
+'Chocolate premium',
+140.00,
+'bolo',
+'imagens/bolo5.png'),
+
+('Bolo Red Velvet',
+'Massa vermelha e cream cheese',
+130.00,
+'bolo',
+'imagens/bolo6.png'),
+
+('Bolo Alpino',
+'Chocolate Alpino',
+125.00,
+'bolo',
+'imagens/bolo7.png'),
+
+('Bolo Chocolate Supremo',
+'Chocolate intenso',
+135.00,
+'bolo',
+'imagens/bolo8.png');
+```
+
+### Inserção das Tortas
+
+```sql
+INSERT INTO produtos
+(nome, descricao, preco, categoria, foto)
+
+VALUES
+
+('Torta de Morango',
+'Morangos frescos',
+85.00,
+'torta',
+'imagens/torta1.png'),
+
+('Torta Holandesa',
+'Creme e biscoito',
+90.00,
+'torta',
+'imagens/torta2.png'),
+
+('Torta de Limão',
+'Limão suave',
+75.00,
+'torta',
+'imagens/torta3.png'),
+
+('Torta de Maracujá',
+'Maracujá natural',
+80.00,
+'torta',
+'imagens/torta4.png'),
+
+('Torta Sensação',
+'Morango e chocolate',
+95.00,
+'torta',
+'imagens/torta5.png'),
+
+('Torta Oreo',
+'Creme Oreo',
+90.00,
+'torta',
+'imagens/torta6.png'),
+
+('Torta Alemã',
+'Receita tradicional',
+85.00,
+'torta',
+'imagens/torta7.png'),
+
+('Torta Chocolate',
+'Chocolate cremoso',
+95.00,
+'torta',
+'imagens/torta8.png');
+```

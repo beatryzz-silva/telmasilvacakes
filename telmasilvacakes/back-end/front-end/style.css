@@ -1,0 +1,599 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Playfair Display', serif;
+}
+
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+        radial-gradient(circle at 10% 20%, rgba(217,123,148,.08) 0%, transparent 20%),
+
+        radial-gradient(circle at 90% 80%, rgba(46,107,67,.08) 0%, transparent 20%),
+
+        linear-gradient(
+            180deg,
+            #fffdf9 0%,
+            #fdf6ee 100%
+        );
+
+    color: #2e2e2e;
+}
+
+.topo {
+    background: #f9f4ea;
+    text-align: center;
+    padding: 15px 20px 10px;
+    border-bottom: 2px solid #2e6b43;
+}
+
+.logo {
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    transition: 0.4s;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.topo h1 {
+
+    font-family: 'Playfair Display', serif;
+
+    color: #2e6b43;
+
+    font-size: 38px;
+
+    margin-top: -15px;
+}
+
+.topo p {
+    color: #d97b94;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.menu-categorias {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+    padding: 15px 28px 10px;
+
+    background: #fdefef;
+
+    flex-wrap: wrap;
+}
+
+button {
+    background: #2e6b43;
+    color: white;
+    border: none;
+
+    padding: 10px 20px;
+
+    border-radius: 22px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+button:hover {
+
+    background: #d97b94;
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+
+button:active {
+
+    transform: scale(0.95);
+}
+
+.apresentacao {
+    text-align: center;
+
+    padding: 15px 20px 35px;
+
+    background: #fdefef;
+
+    margin-top: 0;
+}.apresentacao {
+    text-align: center;
+
+    padding: 15px 20px 35px;
+
+    background: #fdefef;
+
+    margin-top: 0;
+}.apresentacao {
+    text-align: center;
+
+    padding: 15px 20px 35px;
+
+    background: #fdefef;
+
+    margin-top: 0;
+}
+
+.apresentacao h2 {
+    color: #2e6b43;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.apresentacao p {
+    color: #555;
+    font-size: 18px;
+}
+
+.produtos {
+    width: 90%;
+    margin: 0 auto 50px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 26px;
+}
+
+.card {
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    border: 2px solid #f1e2d5;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.20);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+     transform: scale(1.05);
+}
+
+.card-body {
+    padding: 18px;
+}
+
+.card h3 {
+    color: #2e6b43;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.preco {
+    color: #c79a3b;
+    font-size: 28px;
+    font-family: 'Playfair Display', serif;
+    
+    margin-bottom: 14px;
+}
+
+.card button {
+    width: 100%;
+    background: #d97b94;
+    border-radius: 12px;
+}
+
+.card button:hover {
+    background: #2e6b43;
+}
+
+footer {
+    background: #2e6b43;
+    color: #F5D6DE;
+    text-align: center;
+    padding: 25px;
+}
+
+footer h3 {
+    font-size: 24px;
+}
+
+footer p {
+    color: #f5d6de;
+    margin-top: 5px;
+}
+
+@media (max-width: 1100px) {
+    .produtos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 800px) {
+    .produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .topo h1 {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 500px) {
+    .produtos {
+        grid-template-columns: 1fr;
+    }
+
+    .card img {
+        height: 280px;
+    }
+}
+
+.pedido-container {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: #f9f4ea;
+
+    padding: 30px;
+}
+
+.pedido-box {
+
+    width: 500px;
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,.15);
+
+    text-align: center;
+}
+
+.logo-pedido {
+
+    width: 180px;
+
+    margin-bottom: 20px;
+}
+
+.pedido-box h1 {
+
+    color: #2E6B43;
+
+    margin-bottom: 20px;
+}
+
+.pedido-box input,
+.pedido-box textarea {
+
+    width: 100%;
+
+    padding: 15px;
+
+    margin-bottom: 15px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+}
+
+.pedido-box textarea {
+
+    height: 120px;
+
+    resize: none;
+}
+
+.pedido-box button {
+
+    transition: all 0.2s ease;
+}
+
+.pedido-box button:hover {
+
+    transform: translateY(-2px);
+}
+
+.pedido-box button:active {
+
+    transform: scale(0.95);
+}
+
+.card {
+
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 12px 25px rgba(0,0,0,0.20);
+}
+
+.card img {
+
+    transition: transform 0.4s ease;
+}
+
+.card:hover img {
+
+    transform: scale(1.05);
+}
+
+.card button {
+
+    transition: all 0.2s ease;
+}
+
+.card button:active {
+
+    transform: scale(0.95);
+}
+
+@keyframes vibrarSuave {
+
+    0% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-1px);
+    }
+
+    50% {
+        transform: translateX(1px);
+    }
+
+    75% {
+        transform: translateX(-1px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+@keyframes flutuar {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-3px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.menu-categorias {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+
+    padding: 15px 28px 10px;
+
+    background: #fdefef;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 0;
+}
+
+.card button:active {
+
+    animation: vibrarSuave 0.2s;
+
+    transform: scale(0.97);
+}
+
+
+.pedido-box button:active {
+
+    animation: vibrarSuave 0.2s;
+
+    transform: scale(0.97);
+}
+
+.flor {
+    position: fixed;
+    font-size: 40px;
+    opacity: .15;
+    z-index: -1;
+}
+
+.flor1 {
+    top: 100px;
+    left: 30px;
+}
+
+.flor2 {
+    bottom: 100px;
+    right: 40px;
+}
+
+.flor3 {
+    top: 300px;
+    right: 80px;
+}
+
+.footer-info {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 30px;
+
+    margin-top: 10px;
+
+    flex-wrap: wrap;
+}
+
+.footer-info span,
+.footer-info a {
+
+    color: #F5D6DE;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: all 0.3s ease;
+}
+
+.footer-info a:hover {
+
+    color: white;
+
+    transform: translateY(-2px);
+}
+
+.barra-info {
+    background: #2e6b43;
+    color: #f5d6de;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    flex-wrap: wrap;
+}
+
+.card {
+    position: relative;
+}
+
+.selo {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #d97b94;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    z-index: 10;
+    box-shadow: 0 4px 10px rgba(0,0,0,.15);
+}
+
+.link-whatsapp {
+    color: #f5d6de;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.link-whatsapp:hover {
+    color: white;
+    transform: translateY(-3px);
+}
+
+.link-whatsapp:active {
+    animation: vibrarSuave 0.25s;
+    transform: scale(0.95);
+}
+
+@keyframes vibrarSuave {
+
+    0% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-1px);
+    }
+
+    50% {
+        transform: translateX(1px);
+    }
+
+    75% {
+        transform: translateX(-1px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.decoracao-coracao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+
+    background: #fdefef;
+
+    margin-top: 0;
+    margin-bottom: 0;
+
+    padding: 0;
+}
+.decoracao-coracao .linha {
+    width: 80px;
+    height: 2px;
+    background: #e7b6c6;
+    border-radius: 5px;
+}
+
+.decoracao-coracao .coracao {
+    color: #d97b94;
+    font-size: 20px;
+    line-height: 1;
+}
+
+.montar-produto {
+    background: #fdefef;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+.montar-produto h2 {
+    color: #2e6b43;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.opcoes-montagem {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
